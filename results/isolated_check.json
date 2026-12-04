@@ -1,0 +1,44 @@
+{
+  "project": "Module_06",
+  "isolated_archive_extraction": true,
+  "tests_passed": 16,
+  "commands": [
+    {
+      "script": "exercise_6_2.py",
+      "exit_code": 0
+    },
+    {
+      "script": "exercise_6_3.py",
+      "exit_code": 0
+    },
+    {
+      "script": "exercise_6_4.py",
+      "exit_code": 0
+    },
+    {
+      "script": "exercise_6_5.py",
+      "exit_code": 0
+    },
+    {
+      "script": "exercise_6_6.py",
+      "exit_code": 0
+    },
+    {
+      "script": "exercise_6_7.py",
+      "exit_code": 0
+    }
+  ],
+  "fresh_kernel": true,
+  "execution_backend": "ipykernel.inprocess",
+  "executed_code_cells": 16,
+  "embedded_png_outputs": 2,
+  "error_outputs": 0,
+  "nbformat_valid": true,
+  "input_files_unchanged": true,
+  "reproduced_result_files": [
+    "results/women.csv",
+    "results/survival_by_port.csv",
+    "results/survival_by_class_sex.csv",
+    "results/survival_by_age.csv"
+  ]
+}

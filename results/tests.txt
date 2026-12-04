@@ -1,0 +1,21 @@
+test_6_2_inclusive_range (test_exercises.TestExercises.test_6_2_inclusive_range) ... ok
+test_6_3_ignore_missing_without_mutation (test_exercises.TestExercises.test_6_3_ignore_missing_without_mutation) ... ok
+test_6_3_no_known_age (test_exercises.TestExercises.test_6_3_no_known_age) ... ok
+test_6_3_source_maximum (test_exercises.TestExercises.test_6_3_source_maximum) ... ok
+test_6_4_all_women_and_unchanged_source (test_exercises.TestExercises.test_6_4_all_women_and_unchanged_source) ... ok
+test_6_4_missing_and_other_sex (test_exercises.TestExercises.test_6_4_missing_and_other_sex) ... ok
+test_6_5_exact_port_rates (test_exercises.TestExercises.test_6_5_exact_port_rates) ... ok
+test_6_5_unknown_port_not_imputed (test_exercises.TestExercises.test_6_5_unknown_port_not_imputed) ... ok
+test_6_6_countplot_bar_values (test_exercises.TestExercises.test_6_6_countplot_bar_values) ... ok
+test_6_6_counts_account_for_all_passengers (test_exercises.TestExercises.test_6_6_counts_account_for_all_passengers) ... ok
+test_6_7_barplot_rates_and_counts (test_exercises.TestExercises.test_6_7_barplot_rates_and_counts) ... ok
+test_6_7_does_not_modify_original (test_exercises.TestExercises.test_6_7_does_not_modify_original) ... ok
+test_6_7_minimum_maximum_and_closed_right_edges (test_exercises.TestExercises.test_6_7_minimum_maximum_and_closed_right_edges) ... ok
+test_6_7_quartiles_and_unknown_ages (test_exercises.TestExercises.test_6_7_quartiles_and_unknown_ages) ... ok
+test_input_dimensions_and_target (test_exercises.TestExercises.test_input_dimensions_and_target) ... ok
+test_original_files_are_unchanged (test_exercises.TestExercises.test_original_files_are_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.259s
+
+OK
